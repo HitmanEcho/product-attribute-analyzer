@@ -1,0 +1,5 @@
+[
+  {"type":"mcms_key","key":"name","value":"Accio.OfficialSkillsName.ProductAttributeAnalyzer"},
+  {"type":"mcms_key","key":"overview","value":"Accio.OfficialSkillsOverview.ProductAttributeAnalyzer"},
+  {"type":"mcms_key","key":"skill_description","value":"Accio.OfficialSkillsDes.ProductAttributeAnalyzer"}
+]
